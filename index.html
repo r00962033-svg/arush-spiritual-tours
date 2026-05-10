@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arush Spiritual Tours</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#fffaf5;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1561361058-c24cecae35ca?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:60px;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:22px;
+      max-width:850px;
+      margin:auto;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:30px;
+      background:#ff7b00;
+      color:white;
+      padding:15px 35px;
+      text-decoration:none;
+      border-radius:10px;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#e56d00;
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom:40px;
+      color:#ff7b00;
+      font-size:40px;
+    }
+
+    .about p{
+      font-size:18px;
+      text-align:center;
+      max-width:1000px;
+      margin:auto;
+    }
+
+    .packages{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h3{
+      color:#ff7b00;
+      margin-bottom:20px;
+      font-size:28px;
+    }
+
+    .card ul{
+      list-style:none;
+    }
+
+    .card ul li{
+      margin-bottom:12px;
+      font-size:18px;
+    }
+
+    .price{
+      margin-top:20px;
+      font-size:32px;
+      font-weight:bold;
+      color:#111;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      text-align:center;
+    }
+
+    .service-box{
+      background:#fff;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    .service-box h3{
+      margin-top:15px;
+      color:#ff7b00;
+    }
+
+    .contact{
+      background:#111;
+      color:white;
+      text-align:center;
+      border-radius:20px;
+      padding:60px 20px;
+    }
+
+    .contact h2{
+      color:white;
+    }
+
+    footer{
+      background:#ff7b00;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:50px;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:42px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+      h2{
+        font-size:32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO SECTION -->
+
+  <header>
+    <div class="hero">
+      <h1>Arush Spiritual Tours</h1>
+
+      <p>
+        Experience the Divine Soul of Varanasi with complete spiritual tour packages including temple darshan, Ganga Aarti, hotel stay, cab services, boat rides and personal pandit guidance.
+      </p>
+
+      <a href="https://wa.me/919235126561" class="btn">
+        Book on WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+
+  <section class="about">
+
+    <h2>Welcome to Arush Spiritual Tours</h2>
+
+    <p>
+      We provide authentic and comfortable Varanasi spiritual tour experiences for devotees, families and tourists from all over India. Guided personally by local pandit Arush Tripathi, our services include temple darshan, Ganga Aarti, hotel booking, cab and toto services, boat rides and complete spiritual travel planning.
+    </p>
+
+  </section>
+
+  <!-- PACKAGES -->
+
+  <section>
+
+    <h2>Our Tour Packages</h2>
+
+    <div class="packages">
+
+      <div class="card">
+
+        <h3>🕉️ 2 Days Spiritual Package</h3>
+
+        <ul>
+          <li>✔️ Kashi Vishwanath Darshan</li>
+          <li>✔️ Ganga Aarti Experience</li>
+          <li>✔️ Morning Boat Ride</li>
+          <li>✔️ Hotel Stay</li>
+          <li>✔️ Cab / Toto Service</li>
+          <li>✔️ Breakfast Included</li>
+        </ul>
+
+        <div class="price">₹2999 / Person</div>
+
+      </div>
+
+      <div class="card">
+
+        <h3>🌟 3 Days Premium Tour</h3>
+
+        <ul>
+          <li>✔️ Deluxe Hotel Stay</li>
+          <li>✔️ Breakfast & Dinner</li>
+          <li>✔️ Private Cab Service</li>
+          <li>✔️ Sarnath Visit</li>
+          <li>✔️ VIP Ganga Aarti</li>
+          <li>✔️ Personal Pandit Guidance</li>
+        </ul>
+
+        <div class="price">₹4999 / Person</div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+
+  <section>
+
+    <h2>Our Services</h2>
+
+    <div class="services">
+
+      <div class="service-box">
+        <h3>🛕 Temple Darshan</h3>
+        <p>Complete guided temple visits with spiritual assistance.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>🚖 Cab & Toto</h3>
+        <p>Comfortable local transport services across Varanasi.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>🏨 Hotel Booking</h3>
+        <p>Affordable and premium hotel stay options available.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>🌅 Boat Ride</h3>
+        <p>Experience sunrise and evening boat rides on the Ganga.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section>
+
+    <div class="contact">
+
+      <h2>Contact Us</h2>
+
+      <p style="margin-top:20px; font-size:20px;">
+        📞 +91 9235126561 <br><br>
+        📞 +91 7436846800 <br><br>
+        📍 Varanasi, Uttar Pradesh
+      </p>
+
+      <a href="https://wa.me/919235126561" class="btn">
+        Start Booking
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    © 2026 Arush Spiritual Tours | Varanasi Spiritual Travel Services
+  </footer>
+
+</body>
+</html>
